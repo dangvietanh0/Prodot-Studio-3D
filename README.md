@@ -1,7 +1,7 @@
 # Prodot Studio
 
-3D animation on your phone. Model a bit, animate a lot, render it out. No PC needed.
 <img width="2226" height="943" alt="326148" src="https://github.com/user-attachments/assets/4005d14c-1db6-4b25-866a-f1787a6b1806" />
+
 Prodot Studio is an Android app for making 3D scenes and animating them with your fingers. The viewport takes up almost the whole screen and the panels get out of the way when you don't need them. Everything stays on your device: no account, no cloud, no tracking.
 
 It's still in **beta**, so expect rough edges. If something breaks, tell me (see [Found a bug?](#found-a-bug)).
@@ -10,9 +10,9 @@ It's still in **beta**, so expect rough edges. If something breaks, tell me (see
 
 **Latest: 0.4.2 beta** → [Releases](../../releases)
 
-Mirror if GitHub is slow for you: [MediaFire](<https://www.mediafire.com/file/uxubf1j07una33d/Prodot-Studio-0.4.2-arm64-debug.apk/file>) (zip with the APK and its SHA-256 inside)
+Mirror if GitHub is slow for you: [MediaFire](<https://www.mediafire.com/file/uxubf1j07una33d/Prodot-Studio-0.4.2-arm64-debug.apk/file>) (APK)
 
-You need:
+Need:
 
 - Android 7.0 or newer
 - a 64-bit (arm64) phone or tablet. That's pretty much every phone from the last few years
@@ -24,7 +24,7 @@ You need:
 
 ## What it can do
 
-**Build stuff**
+**Build**
 - Primitives (cube, sphere, cylinder, cone, torus, plane), 3D text, lights, cameras, empties
 - Basic mesh editing: vertex, edge and face modes
 - Import glTF/GLB, OBJ, FBX, Godot scenes and Blender `.blend` files (Blender 2.80 to 5.x, read straight from the file)
@@ -42,7 +42,7 @@ You need:
 **Simulate**
 - Rigid-body physics, particles and cloth
 
-**Camera stuff**
+**Camera**
 - Look through any camera and keep editing: move it with gestures, set keys, scrub
 - Live render inside the camera view
 - Depth of field from real lens math (focal length from the FOV, f-stop, focus distance or focus on an object)
@@ -62,7 +62,6 @@ You need:
 - `.blend` import skips armatures, shape keys, curves and most modifiers. Apply them in Blender first
 - Videos on objects need MP4 or MOV. OGV only works as a reference
 - Motion blur is camera-only. Objects moving past a still camera don't smear
-- No project backup or export yet (see the uninstall warning above)
 
 ## Phones it's been tested on
 
