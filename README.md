@@ -1,9 +1,9 @@
 # Prodot Studio
 
 3D animation on your phone. Model a bit, animate a lot, render it out. No PC needed.
-
-Prodot Studio is an Android app for making 3D scenes and animating them with your fingers. The viewport takes up almost the whole screen and the panels get out of the way when you don't need them. Everything stays on your device: no account, no cloud, no tracking.
 <img width="2226" height="943" alt="326148" src="https://github.com/user-attachments/assets/4005d14c-1db6-4b25-866a-f1787a6b1806" />
+Prodot Studio is an Android app for making 3D scenes and animating them with your fingers. The viewport takes up almost the whole screen and the panels get out of the way when you don't need them. Everything stays on your device: no account, no cloud, no tracking.
+
 It's still in **beta**, so expect rough edges. If something breaks, tell me (see [Found a bug?](#found-a-bug)).
 
 ## Download
@@ -32,12 +32,12 @@ You need:
 - Put an image or a video on any object, so screens, posters and photo cards are easy. Videos play in sync with the timeline
 
 **Animate**
+<img width="2240" height="938" alt="326150" src="https://github.com/user-attachments/assets/29c20b32-5579-4623-b2bc-b2a80fa8ec70" />
 - Keyframes, a timeline, clips and a motion graph with easing presets and custom curves
 - Position, rotation and scale curves stay in sync by default, so things don't move and turn at different speeds
 - Per-object loops (repeat, ping-pong)
 - Set when each object appears and disappears, right on the timeline
 - Pose and key skeletons that come with imported models (building rigs from scratch is locked for now)
-<img width="2240" height="938" alt="326150" src="https://github.com/user-attachments/assets/29c20b32-5579-4623-b2bc-b2a80fa8ec70" />
 
 **Simulate**
 - Rigid-body physics, particles and cloth
@@ -50,11 +50,11 @@ You need:
 - Motion tracking from a video, like Blender's camera tracker (beta, turn it on in Settings → Beta features)
 
 **Render and export**
+<img width="3840" height="2160" alt="326153" src="https://github.com/user-attachments/assets/009e62fe-c6f3-4362-a555-608f8f3ef281" />
 - PNG stills, PNG sequences, GIF and H.264 MP4 with audio
 - Audio tracks with fades, trim and mute
 - 3D export to GLB, glTF, OBJ, STL, PLY, USDA and Godot scenes
 - Two looks: a light preview for editing, and a full render mode with real lights, shadows, GI, reflections and post effects
-<img width="3840" height="2160" alt="326153" src="https://github.com/user-attachments/assets/009e62fe-c6f3-4362-a555-608f8f3ef281" />
 
 ## Not there yet
 
