@@ -1,0 +1,20 @@
+Prodot Studio
+Copyright (c) 2026 dangvietanh0. All rights reserved.
+
+The Prodot Studio app (its code, shaders, interface, artwork and the APK files
+published here) is proprietary and its source is closed for now.
+
+You may download, install and use the published APKs for free. Scenes,
+renders and exports you make with the app are yours.
+
+Without written permission you may not:
+- re-upload, mirror or sell the APKs, or ship them inside another product;
+- modify, repackage or re-sign the APKs;
+- decompile or extract the app's code or assets to reuse them elsewhere.
+
+The app is provided "as is", without warranty of any kind. It is beta
+software: keep backups of anything important.
+
+Third-party parts (Godot Engine, the IBM Plex fonts, the Lucide icons and the
+Android libraries the build pulls in) stay under their own licenses. See
+THIRD_PARTY.md and the licenses/ folder.

@@ -1,0 +1,50 @@
+name: Bug report
+description: Something broke, crashed or looks wrong
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting! The diagnostics zip helps a ton: Settings → Diagnostics → Export report. It ends up in `Documents/Prodot Studio/diagnostics`.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you did, what you expected, what you got. Screenshots or a screen recording are great.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: App version
+      placeholder: 0.4.2 beta
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Phone or tablet and Android version
+      placeholder: Pixel 9, Android 16
+    validations:
+      required: true
+  - type: dropdown
+    id: renderer
+    attributes:
+      label: Renderer (Settings → Graphics)
+      options:
+        - Mobile
+        - Forward+
+        - Not sure
+  - type: dropdown
+    id: often
+    attributes:
+      label: How often?
+      options:
+        - Every time
+        - Sometimes
+        - Once
+  - type: textarea
+    id: report
+    attributes:
+      label: Diagnostics report
+      description: Drag the zip from Settings → Diagnostics → Export report in here.

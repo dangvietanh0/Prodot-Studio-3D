@@ -1,0 +1,11 @@
+name: Idea or request
+description: Something you'd like the app to do
+labels: [idea]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What do you want to do?
+      description: Describe the thing you're trying to make, not only the button you want. Other apps that do it well are a useful reference.
+    validations:
+      required: true
