@@ -2,7 +2,7 @@
 
 ## 0.4.2 beta
 
-Big one. The short version:
+Big update. The short version:
 
 **New**
 - Camera motion blur, with a shutter angle (180° = film look). You see it in the camera view and in every render
