@@ -21,8 +21,6 @@ You need:
 ### Read this before updating
 
 - It's not on the Play Store, so Android will ask you to allow installs from unknown sources. Normal for sideloaded APKs. The builds are also **debug builds**: a bit bigger and slower than a release build would be.
-- Right now each build can be signed with a different key. If Android says the app "isn't installed" or "conflicts with an existing package", you have to uninstall the old version first.
-- **Uninstalling deletes your projects** (they live in the app's private storage, and there's no project backup yet). Renders and 3D exports in `Documents/Prodot Studio` stay. So render or export what you need before you update. Yeah, I know, it's annoying. It's on the fix list.
 
 ## What it can do
 
