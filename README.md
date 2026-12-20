@@ -10,7 +10,7 @@ It's still in **beta**, so expect rough edges. If something breaks, tell me (see
 
 **Latest: 0.4.2 beta** → [Releases](../../releases)
 
-Mirror if GitHub is slow for you: [MediaFire](<https://www.mediafire.com/file/l9blavuah9efuxg/Prodot-Studio-0.4.2-arm64-debug+(4).zip/file>) (zip with the APK and its SHA-256 inside)
+Mirror if GitHub is slow for you: [MediaFire](<https://www.mediafire.com/file/uxubf1j07una33d/Prodot-Studio-0.4.2-arm64-debug.apk/file>) (zip with the APK and its SHA-256 inside)
 
 You need:
 
