@@ -20,7 +20,7 @@ Need:
 - a 64-bit (arm64) phone or tablet. That's pretty much every phone from the last few years
 - a GPU with Vulkan for the good renderer (there's an OpenGL fallback)
 
-### Read this before updating
+### Before you update
 
 - Coming from 0.4.2? Just install 0.5.2 right on top. Your projects stay put.
 - If Android won't let you update, **don't uninstall yet**. Uninstalling wipes your projects. [Hit me up](../../issues/new/choose) first and we'll sort it out.
@@ -28,7 +28,7 @@ Need:
 
 ## What's new in 0.5.2
 
-It's a big one. The good stuff:
+It's a big one. Highlights:
 
 - **VisualX**, a path tracer that runs on your phone's GPU. Real reflections, real glass, real soft light. It's in beta, so flip it on in Settings → Beta
 - **A whole new look.** Way less clutter, and you can pick your own colors and background
@@ -95,13 +95,13 @@ Everything else is in the [changelog](CHANGELOG.md).
 - Panel color, accent color, and your own picture behind the project list
 - Plugins (beta): small scripts that add tools, objects and file formats. Off by default, and they get checked before they run
 
-## Not there yet
+## Known limits
 
 - Rig building (adding bones, skinning your own meshes) is switched off in this build
 - `.blend` import skips armatures, shape keys, curves and most modifiers. Apply them in Blender first
 - Videos on objects need MP4 or MOV. OGV only works as a reference
 - Motion blur is camera-only. Objects moving past a still camera don't smear
-- VisualX takes its sweet time on heavy scenes, and your phone will get warm. That's just how path tracing goes
+- VisualX is slow on heavy scenes, and your phone will get warm
 - USD import: characters come in at their bind pose, and dome lights and curves get skipped
 
 ## Phones it's been tested on
