@@ -12,7 +12,7 @@ It's still in **beta**, so expect rough edges. If something breaks, tell me (see
 
 **Latest: 0.5.2 beta** → [Releases](../../releases)
 
-Don't see the 0.5.2 APK in there yet? It's still baking. Check back in a bit, or grab 0.4.2 for now ([MediaFire mirror](<https://www.mediafire.com/file/uxubf1j07una33d/Prodot-Studio-0.4.2-arm64-debug.apk/file>)).
+Mirror, if GitHub is slow for you or it's not up there yet: [MediaFire](<https://www.mediafire.com/file/q3oymi69q4bcjlp/Prodot-Studio-0.5.2-arm64-debug.zip/file>) (it's a zip, unzip it and open the APK inside)
 
 Need:
 
